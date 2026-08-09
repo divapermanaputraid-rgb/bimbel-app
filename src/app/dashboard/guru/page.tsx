@@ -161,6 +161,7 @@ export default async function GuruDashboardPage() {
           <Link href="/dashboard/guru/absensi" className="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold text-sm hover:bg-emerald-700">📋 Absensi</Link>
           <Link href="/dashboard/guru/audit" className="bg-purple-600 text-white px-4 py-2 rounded-lg font-bold text-sm hover:bg-purple-700">🤖 AI Audit</Link>
           <Link href="/dashboard/guru/students" className="bg-white border border-indigo-200 text-indigo-700 px-4 py-2 rounded-lg font-bold text-sm hover:bg-indigo-50">👥 Siswa</Link>
+          <Link href="/dashboard/guru/bank-soal" className="bg-white border border-indigo-200 text-indigo-700 px-4 py-2 rounded-lg font-bold text-sm hover:bg-indigo-50">📚 Bank Soal</Link>
         </div>
       </div>
 
