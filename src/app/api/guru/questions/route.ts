@@ -23,9 +23,9 @@ export async function GET(request: Request) {
 
   const { data, error } = await supabase
     .from('questions')
-    .select('id, material_id, tipe, soal, pilihan, jawaban_benar, level, xp, explanation, updated_at')
+    .select('id, material_id, question, options, answer_key, explanation, difficulty, created_at, updated_at')
     .eq('material_id', material_id)
-    .order('level', { ascending: true });
+    .order('difficulty', { ascending: true });
 
   if (error) return NextResponse.json({ error: error.message }, { status: 500 });
 
