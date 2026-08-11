@@ -1,5 +1,5 @@
 
--- Migration: 070_seed_k5_ipas_all.sql
+-- Migration: 072_seed_k5_ipas_all.sql
 -- Description: Seed 20 soal REAL per materi untuk k5-ipas-01 sampai 08 (Total 160 soal)
 -- Menggunakan INSERT ON CONFLICT DO UPDATE
 

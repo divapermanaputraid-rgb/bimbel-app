@@ -1,5 +1,5 @@
 
--- Migration: 069_seed_k5_bing_all.sql
+-- Migration: 071_seed_k5_bing_all.sql
 -- Description: Seed 20 soal REAL per materi untuk k5-bing-01 sampai 09 (Total 180 soal)
 -- Menggunakan INSERT ON CONFLICT DO UPDATE
 
